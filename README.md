@@ -1,13 +1,13 @@
+[![Livive](docs/assets/livive-banner.png)](https://www.livive.net/)
+
 # Sprites · Livive
 
-A browser-based 3D-to-sprite workshop. Preview turntable views and animation frames from GLB/glTF models, then export sprite sheets or cropped single sprites. For the oblique scene sandbox, visit <https://oblique.livive.net/>.
+A browser-based 3D-to-sprite workshop. Preview turntable views and animation frames from GLB/glTF models, then export sprite sheets or cropped single sprites.
 
-## Run locally
+- **Live:** <https://sprites.livive.net/>
+- **Docs:** [docs/README.md](docs/README.md)
+- **Quickstart:** `./run.sh` (or `docker compose -f docker/compose.yaml up --build`)
 
-```sh
-./run.sh
-```
+-----
 
-Open <http://127.0.0.1:8000>. The site is static; Python is used only to serve the local files. Three.js is loaded from jsDelivr, so a network connection is required. Models and the catalog are in `models/`.
-
-The main page provides the Turntable preview. Model catalog entries live in `models/models.json`; model assets are stored in `models/assets/`.
+[![Mapped by AI-Atlas](https://getaiatlas.com/api/badge/jpeckenpaugh/sprites-livive-net)](https://getaiatlas.com/projects/jpeckenpaugh/sprites-livive-net)
